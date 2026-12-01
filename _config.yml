@@ -1,0 +1,6 @@
+title: "How to Master Git: The Complete 2027 Roadmap for Git and GitHub"
+description: "How to master Git and GitHub in 2027: a free staged roadmap from first commit to rebase, reflog recovery, pull requests, team workflows, bisect, worktrees and Git internals, with a cheat sheet, fix-it guide, exercises and Git 3.0 notes."
+theme: jekyll-theme-cayman
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
